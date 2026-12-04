@@ -1,7 +1,7 @@
 {
   "lab": "t2d20",
   "version": "1.0.0",
-  "commit": "11c533453d6ea157fd0ff75fd86b3a2fe5cc2843",
+  "commit": "fb8605c4a4b9ecf2b2c2ce1e29c7db0d2c0c092e",
   "mode": "public",
   "llm_mode": "mock",
   "checks": [
